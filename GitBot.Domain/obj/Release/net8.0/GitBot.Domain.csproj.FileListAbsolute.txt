@@ -1,0 +1,11 @@
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Domain\bin\Release\net8.0\GitBot.Domain.deps.json
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Domain\bin\Release\net8.0\GitBot.Domain.dll
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Domain\bin\Release\net8.0\GitBot.Domain.pdb
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Domain\obj\Release\net8.0\GitBot.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Domain\obj\Release\net8.0\GitBot.Domain.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Domain\obj\Release\net8.0\GitBot.Domain.AssemblyInfo.cs
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Domain\obj\Release\net8.0\GitBot.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Domain\obj\Release\net8.0\GitBot.Domain.dll
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Domain\obj\Release\net8.0\refint\GitBot.Domain.dll
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Domain\obj\Release\net8.0\GitBot.Domain.pdb
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Domain\obj\Release\net8.0\ref\GitBot.Domain.dll

@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "GitBot.InfraStructure/1.0.0": {
+        "dependencies": {
+          "GitBot.Application": "1.0.0",
+          "GitBot.Domain": "1.0.0"
+        },
+        "runtime": {
+          "GitBot.InfraStructure.dll": {}
+        }
+      },
+      "GitBot.Application/1.0.0": {
+        "dependencies": {
+          "GitBot.Domain": "1.0.0"
+        },
+        "runtime": {
+          "GitBot.Application.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "GitBot.Domain/1.0.0": {
+        "runtime": {
+          "GitBot.Domain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GitBot.InfraStructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GitBot.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GitBot.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

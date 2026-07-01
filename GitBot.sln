@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitBot.Domain", "GitBot.Domain\GitBot.Domain.csproj", "{83C9B91B-3AD1-4847-B59E-875F25125616}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitBot.Application", "GitBot.Application\GitBot.Application.csproj", "{FDB947C8-7DAC-4FCA-B4EB-C2D9BC327725}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitBot.InfraStructure", "GitBot.InfraStructure\GitBot.InfraStructure.csproj", "{5A27AD50-EDFF-4704-9289-266BE59CB773}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitBot.Tests", "GitBot.Tests\GitBot.Tests.csproj", "{5CB87CA8-6B5C-49A0-993F-28DE85F87546}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitBot.Console", "GitBot.Console\GitBot.Console.csproj", "{2ADBCD67-333B-48E9-ADF6-C082D56C1B64}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{83C9B91B-3AD1-4847-B59E-875F25125616}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83C9B91B-3AD1-4847-B59E-875F25125616}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83C9B91B-3AD1-4847-B59E-875F25125616}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83C9B91B-3AD1-4847-B59E-875F25125616}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FDB947C8-7DAC-4FCA-B4EB-C2D9BC327725}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDB947C8-7DAC-4FCA-B4EB-C2D9BC327725}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDB947C8-7DAC-4FCA-B4EB-C2D9BC327725}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDB947C8-7DAC-4FCA-B4EB-C2D9BC327725}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A27AD50-EDFF-4704-9289-266BE59CB773}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A27AD50-EDFF-4704-9289-266BE59CB773}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A27AD50-EDFF-4704-9289-266BE59CB773}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A27AD50-EDFF-4704-9289-266BE59CB773}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5CB87CA8-6B5C-49A0-993F-28DE85F87546}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CB87CA8-6B5C-49A0-993F-28DE85F87546}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CB87CA8-6B5C-49A0-993F-28DE85F87546}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CB87CA8-6B5C-49A0-993F-28DE85F87546}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2ADBCD67-333B-48E9-ADF6-C082D56C1B64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2ADBCD67-333B-48E9-ADF6-C082D56C1B64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2ADBCD67-333B-48E9-ADF6-C082D56C1B64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2ADBCD67-333B-48E9-ADF6-C082D56C1B64}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\bin\Debug\net8.0\GitBot.Application.deps.json
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\bin\Debug\net8.0\GitBot.Application.dll
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\bin\Debug\net8.0\GitBot.Application.pdb
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\bin\Debug\net8.0\GitBot.Domain.dll
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\bin\Debug\net8.0\GitBot.Domain.pdb
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\obj\Debug\net8.0\GitBot.Application.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\obj\Debug\net8.0\GitBot.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\obj\Debug\net8.0\GitBot.Application.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\obj\Debug\net8.0\GitBot.Application.AssemblyInfo.cs
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\obj\Debug\net8.0\GitBot.Application.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\obj\Debug\net8.0\GitBot.A.5D848511.Up2Date
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\obj\Debug\net8.0\GitBot.Application.dll
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\obj\Debug\net8.0\refint\GitBot.Application.dll
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\obj\Debug\net8.0\GitBot.Application.pdb
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.Application\obj\Debug\net8.0\ref\GitBot.Application.dll

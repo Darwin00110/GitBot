@@ -1,0 +1,17 @@
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\bin\Release\net8.0\GitBot.InfraStructure.deps.json
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\bin\Release\net8.0\GitBot.InfraStructure.dll
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\bin\Release\net8.0\GitBot.InfraStructure.pdb
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\bin\Release\net8.0\GitBot.Application.dll
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\bin\Release\net8.0\GitBot.Domain.dll
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\bin\Release\net8.0\GitBot.Domain.pdb
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\bin\Release\net8.0\GitBot.Application.pdb
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\obj\Release\net8.0\GitBot.InfraStructure.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\obj\Release\net8.0\GitBot.InfraStructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\obj\Release\net8.0\GitBot.InfraStructure.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\obj\Release\net8.0\GitBot.InfraStructure.AssemblyInfo.cs
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\obj\Release\net8.0\GitBot.InfraStructure.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\obj\Release\net8.0\GitBot.I.A597E0E5.Up2Date
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\obj\Release\net8.0\GitBot.InfraStructure.dll
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\obj\Release\net8.0\refint\GitBot.InfraStructure.dll
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\obj\Release\net8.0\GitBot.InfraStructure.pdb
+C:\Users\Admin\Desktop\SCRIPTS\gitbot\GitBot.InfraStructure\obj\Release\net8.0\ref\GitBot.InfraStructure.dll
